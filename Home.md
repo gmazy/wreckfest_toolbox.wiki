@@ -1,5 +1,7 @@
 Welcome to the wreckfest_toolbox wiki!
 
-[https://github.com/ThomsGuillemot/wreckfest_toolbox/wiki](Wiki of ThomsGuillemot Wreckfest Toolbox )
+## Documentation Elsewhere
 
-[https://tads.me.uk/wfwiki/index.php?title=Modding:Object_Properties](Bgo Exporter Object Properties at Modding Wiki)
+[Wiki of ThomsGuillemot Wreckfest Toolbox](https://github.com/ThomsGuillemot/wreckfest_toolbox/wiki)
+
+[Bgo Exporter Object Properties at Modding Wiki](https://tads.me.uk/wfwiki/index.php?title=Modding:Object_Properties)
