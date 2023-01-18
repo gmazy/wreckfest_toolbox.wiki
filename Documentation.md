@@ -1,6 +1,3 @@
-Welcome to the wreckfest_toolbox wiki!
-
-# Documentation:
 ## General:
 * [Original Toolbox Wiki](https://github.com/ThomsGuillemot/wreckfest_toolbox/wiki)
 
