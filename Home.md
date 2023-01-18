@@ -1,5 +1,11 @@
 Welcome to the wreckfest_toolbox wiki!
 
-[Toolbox Wiki](https://github.com/ThomsGuillemot/wreckfest_toolbox/wiki)
+# Documentation:
+## General:
+* [Original Toolbox Wiki](https://github.com/ThomsGuillemot/wreckfest_toolbox/wiki)
 
-[Bgo Exporter Object Properties](https://tads.me.uk/wfwiki/index.php?title=Modding:Object_Properties)
+## Bgo Exporter:
+* [Object Properties](https://tads.me.uk/wfwiki/index.php?title=Modding:Object_Properties)
+* [Material Setup](https://vga.mywire.org/wf/bgo_exporter_wftb_materials.png)  
+* [Build Errors](https://tads.me.uk/wfwiki/index.php?title=Modding:Build_Errors)
+* [Technical Art Guide (3ds Max)](https://tads.me.uk/wfwiki/index.php?title=Modding_Tracks:Track_Modding_Guide)
