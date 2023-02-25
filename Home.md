@@ -8,3 +8,10 @@
 * [Material Setup](https://vga.mywire.org/wf/bgo_exporter_wftb_materials.png)  
 * [Build Errors](https://tads.me.uk/wfwiki/index.php?title=Modding:Build_Errors)
 * [Technical Art Guide (3ds Max)](https://tads.me.uk/wfwiki/index.php?title=Modding_Tracks:Track_Modding_Guide)
+   
+<br />
+
+# Scne Importer:
+
+Importer build to work with toolbox.  
+* [Download](https://vga.mywire.org/wf/blender_scne.htm)
