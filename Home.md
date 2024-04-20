@@ -10,8 +10,3 @@
 * [Technical Art Guide (3ds Max)](https://tads.me.uk/wfwiki/index.php?title=Modding_Tracks:Track_Modding_Guide)
    
 <br />
-
-# Scne Importer:
-
-Importer build to work with toolbox.  
-* [Download](https://mazay.fi/wf/blender_scne.htm)
